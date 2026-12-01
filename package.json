@@ -37,8 +37,8 @@
     }
   },
   "devDependencies": {
-    "@rohal12/spindle": "^0.64.24",
-    "@rohal12/spindle-lsp": "^0.15.56",
+    "@rohal12/spindle": "^0.64.27",
+    "@rohal12/spindle-lsp": "^0.15.62",
     "@rohal12/twee-ts": "^2.1.0",
     "@types/archiver": "^8.0.0",
     "@types/browser-sync": "^2.29.1",
@@ -53,6 +53,6 @@
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
     "vitepress": "^1.6.4",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }
