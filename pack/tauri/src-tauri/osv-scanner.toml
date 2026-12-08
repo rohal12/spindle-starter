@@ -33,3 +33,8 @@ reason = "zbus_names 4 is unmaintained as a separate crate (no vulnerability): z
 id = "RUSTSEC-2026-0372"
 ignoreUntil = 2027-04-28
 reason = "zvariant_derive 5 is unmaintained as a separate crate (no vulnerability): zbus 6 absorbed it. It comes through zbus 5 from tauri-plugin-opener 2.7.2, the latest, which has not moved to zbus 6."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+ignoreUntil = 2027-06-09
+reason = "chrono 0.4.45 is unmaintained (no vulnerability). Cargo.lock lists it as an optional dependency of serde_with 3.24.0 (through tauri-utils), but no crate turns on serde_with's chrono feature, so it is never built: cargo tree -i chrono --target all prints nothing."
