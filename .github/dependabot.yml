@@ -26,6 +26,13 @@ updates:
       npm-minor-patch:
         patterns: ["*"]
         update-types: [minor, patch]
+      # Capacitor's packages need the same major version (each peers on
+      # @capacitor/core), so a major update of one alone cannot install. It
+      # comes as one PR, not merged automatically: it also needs `npx cap
+      # migrate` on pack/capacitor/android.
+      capacitor-major:
+        patterns: ["@capacitor/*"]
+        update-types: [major]
       npm-security:
         applies-to: security-updates
         patterns: ["*"]
@@ -52,7 +59,7 @@ updates:
     schedule:
       interval: weekly
     # The Gradle wrapper and the Android Gradle plugin move together with
-    # Capacitor (`npx cap migrate`): Gradle 9.6 and later cannot load AGP 8
+    # Capacitor (`npx cap migrate`), whose major version sets both
     ignore:
       - dependency-name: gradle-wrapper
         update-types: ["version-update:semver-major"]
