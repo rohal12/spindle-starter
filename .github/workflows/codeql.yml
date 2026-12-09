@@ -63,7 +63,7 @@ jobs:
           mkdir -p web-assets && echo '<!doctype html>' > web-assets/index.html
           npx cap sync android
           cd android
-          ./gradlew --no-daemon :capacitor-android:compileDebugJavaWithJavac :capacitor-cordova-android-plugins:compileDebugJavaWithJavac
+          ./gradlew --no-daemon :capacitor-android:compileDebugJavaWithJavac
 
       - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
@@ -82,7 +82,6 @@ jobs:
           :app:compileDebugUnitTestJavaWithJavac
           :app:compileDebugAndroidTestJavaWithJavac
           -x :capacitor-android:compileDebugJavaWithJavac
-          -x :capacitor-cordova-android-plugins:compileDebugJavaWithJavac
 
       - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
