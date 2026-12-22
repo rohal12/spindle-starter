@@ -41,21 +41,21 @@
     "ws": "^8.23.1"
   },
   "devDependencies": {
-    "@rohal12/spindle": "^0.64.49",
-    "@rohal12/spindle-lsp": "^0.15.89",
+    "@rohal12/spindle": "^0.64.54",
+    "@rohal12/spindle-lsp": "^0.15.98",
     "@rohal12/twee-ts": "^2.1.0",
     "@types/archiver": "^8.0.0",
     "@types/browser-sync": "^2.29.1",
     "archiver": "^8.0.0",
     "browser-sync": "^3.0.4",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "postcss-preset-env": "^11.6.3",
     "postcss-selector-parser": "^7.2.1",
     "sass": "^1.109.0",
     "smol-toml": "^1.9.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitepress": "^1.6.4",
     "vitest": "^5.1.2"
   }
