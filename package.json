@@ -41,8 +41,8 @@
     "ws": "^8.23.1"
   },
   "devDependencies": {
-    "@rohal12/spindle": "^0.64.54",
-    "@rohal12/spindle-lsp": "^0.15.98",
+    "@rohal12/spindle": "^0.64.75",
+    "@rohal12/spindle-lsp": "^0.15.106",
     "@rohal12/twee-ts": "^2.1.0",
     "@types/archiver": "^8.0.0",
     "@types/browser-sync": "^2.29.1",
@@ -54,8 +54,8 @@
     "sass": "^1.109.0",
     "smol-toml": "^1.9.1",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
     "vitepress": "^1.6.4",
     "vitest": "^5.1.2"
   }
